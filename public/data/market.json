@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:53:51.712Z",
+  "updatedAt": "2026-11-28T22:00:00.012Z",
   "period": "3mo",
   "universeSize": 503,
   "source": {
@@ -8552,6 +8552,12 @@
   ],
   "news": [
     {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "imageUrl": null,
+      "publishedAt": "2026-11-28T14:00:01.000Z"
+    },
+    {
       "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
       "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
       "imageUrl": null,
@@ -8564,28 +8570,34 @@
       "publishedAt": "2026-11-27T22:00:57.000Z"
     },
     {
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "imageUrl": null,
+      "publishedAt": "2026-11-28T14:06:43.000Z"
+    },
+    {
       "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
       "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
       "imageUrl": null,
       "publishedAt": "2026-11-27T16:43:14.000Z"
     },
     {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
+      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
       "imageUrl": null,
-      "publishedAt": "2026-11-28T14:00:01.000Z"
+      "publishedAt": "2026-11-28T13:56:15.000Z"
+    },
+    {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "imageUrl": null,
+      "publishedAt": "2026-11-28T21:25:53.000Z"
     },
     {
       "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
       "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
       "imageUrl": null,
       "publishedAt": "2026-11-28T13:46:46.000Z"
-    },
-    {
-      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
-      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T13:56:15.000Z"
     },
     {
       "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
@@ -8597,19 +8609,7 @@
       "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
       "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
       "imageUrl": null,
-      "publishedAt": "2026-11-28T13:38:18.000Z"
-    },
-    {
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "imageUrl": null,
-      "publishedAt": "2026-11-27T15:52:00.000Z"
-    },
-    {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T06:00:01.000Z"
+      "publishedAt": "2026-11-28T16:25:40.000Z"
     },
     {
       "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
@@ -8618,10 +8618,10 @@
       "publishedAt": "2026-11-28T13:00:02.000Z"
     },
     {
-      "title": "New car prices are at a record high. Here's where to look for deals",
-      "url": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
+      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+      "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
       "imageUrl": null,
-      "publishedAt": "2026-11-27T13:15:01.000Z"
+      "publishedAt": "2026-11-28T14:34:57.000Z"
     }
   ],
   "ipoNews": [
@@ -217415,7 +217415,7 @@
           "c": 370.45
         },
         {
-          "t": "2026-11-27T18:00:00.000Z",
+          "t": "2026-11-27T18:00:01.000Z",
           "c": 369.94
         }
       ],
@@ -217577,7 +217577,7 @@
           "c": 345.12
         },
         {
-          "t": "2026-11-27T18:00:00.000Z",
+          "t": "2026-11-27T18:00:01.000Z",
           "c": 369.94
         }
       ]

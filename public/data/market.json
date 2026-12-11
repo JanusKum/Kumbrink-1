@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:46:57.017Z",
+  "updatedAt": "2026-12-11T11:20:16.716Z",
   "period": "3mo",
   "universeSize": 503,
   "source": {
@@ -8552,34 +8552,28 @@
   ],
   "news": [
     {
-      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T10:43:59.000Z"
+    },
+    {
+      "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:19:44.000Z"
+    },
+    {
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T09:00:01.000Z"
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:15:52.000Z"
-    },
-    {
-      "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
-      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:21:12.000Z"
-    },
-    {
-      "title": "Nvidia’s China problem: A map through the indictments",
-      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T17:31:32.000Z"
-    },
-    {
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:14:53.000Z"
-    },
-    {
-      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:49:16.000Z"
+      "publishedAt": "2026-12-10T22:53:34.000Z"
     },
     {
       "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
@@ -8588,40 +8582,46 @@
       "publishedAt": "2026-12-10T19:01:16.000Z"
     },
     {
-      "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T20:48:22.000Z"
+      "publishedAt": "2026-12-11T10:58:42.000Z"
     },
     {
-      "title": "Here's the inflation breakdown for November 2026 — in one chart",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T19:05:08.000Z"
-    },
-    {
-      "title": "Michigan auto industry under pressure from China, Southern states",
-      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:00:01.000Z"
-    },
-    {
-      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T17:06:47.000Z"
-    },
-    {
-      "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-      "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:47:19.000Z"
+      "publishedAt": "2026-12-11T11:16:20.000Z"
     },
     {
       "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
       "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:12:47.000Z"
+    },
+    {
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T00:56:16.000Z"
+    },
+    {
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T19:51:51.000Z"
+    },
+    {
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T06:02:14.000Z"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T06:00:01.000Z"
     }
   ],
   "ipoNews": [],
@@ -13672,7 +13672,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 204.01
+          "c": 204.02
         }
       ],
       "history1y": [],
@@ -24872,11 +24872,11 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 266.17
+          "c": 265.45
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
-          "c": 263.2
+          "c": 263.15
         },
         {
           "t": "2026-12-10T21:00:00.000Z",
@@ -52083,8 +52083,8 @@
           "c": 313.15
         },
         {
-          "t": "2026-11-17T15:30:00.000Z",
-          "c": 309.2
+          "t": "2026-11-17T16:30:00.000Z",
+          "c": 310.24
         },
         {
           "t": "2026-11-17T19:30:00.000Z",
@@ -52095,8 +52095,8 @@
           "c": 306.77
         },
         {
-          "t": "2026-11-18T19:30:00.000Z",
-          "c": 307.17
+          "t": "2026-11-18T20:30:00.000Z",
+          "c": 305.57
         },
         {
           "t": "2026-11-19T16:30:00.000Z",
@@ -52107,8 +52107,8 @@
           "c": 301.18
         },
         {
-          "t": "2026-11-20T16:30:00.000Z",
-          "c": 306.38
+          "t": "2026-11-20T17:30:00.000Z",
+          "c": 304.92
         },
         {
           "t": "2026-11-20T20:30:00.000Z",
@@ -52119,8 +52119,8 @@
           "c": 300.67
         },
         {
-          "t": "2026-11-23T20:30:00.000Z",
-          "c": 302.11
+          "t": "2026-11-24T14:30:00.000Z",
+          "c": 309
         },
         {
           "t": "2026-11-24T17:30:00.000Z",
@@ -52131,80 +52131,80 @@
           "c": 313
         },
         {
-          "t": "2026-11-25T17:30:00.000Z",
-          "c": 318.69
+          "t": "2026-11-25T18:30:00.000Z",
+          "c": 318.09
         },
         {
-          "t": "2026-11-27T14:30:00.000Z",
-          "c": 318.83
+          "t": "2026-11-27T15:30:00.000Z",
+          "c": 318.13
         },
         {
           "t": "2026-11-30T14:30:00.000Z",
           "c": 316.23
         },
         {
-          "t": "2026-11-30T17:30:00.000Z",
-          "c": 315.45
+          "t": "2026-11-30T18:30:00.000Z",
+          "c": 314.7
         },
         {
-          "t": "2026-12-01T14:30:00.000Z",
-          "c": 313.35
+          "t": "2026-12-01T15:30:00.000Z",
+          "c": 313.07
         },
         {
           "t": "2026-12-01T18:30:00.000Z",
           "c": 312.38
         },
         {
-          "t": "2026-12-02T14:30:00.000Z",
-          "c": 315.74
+          "t": "2026-12-02T15:30:00.000Z",
+          "c": 316.37
         },
         {
-          "t": "2026-12-02T18:30:00.000Z",
-          "c": 315.65
+          "t": "2026-12-02T19:30:00.000Z",
+          "c": 316.96
         },
         {
           "t": "2026-12-03T15:30:00.000Z",
           "c": 312.95
         },
         {
-          "t": "2026-12-03T18:30:00.000Z",
-          "c": 313.71
+          "t": "2026-12-03T19:30:00.000Z",
+          "c": 313.58
         },
         {
-          "t": "2026-12-04T15:30:00.000Z",
-          "c": 321.9
+          "t": "2026-12-04T16:30:00.000Z",
+          "c": 321.45
         },
         {
           "t": "2026-12-04T19:30:00.000Z",
           "c": 318.93
         },
         {
-          "t": "2026-12-07T15:30:00.000Z",
-          "c": 321.32
+          "t": "2026-12-07T16:30:00.000Z",
+          "c": 320.05
         },
         {
-          "t": "2026-12-07T19:30:00.000Z",
-          "c": 319.76
+          "t": "2026-12-07T20:30:00.000Z",
+          "c": 320.55
         },
         {
-          "t": "2026-12-08T16:30:00.000Z",
-          "c": 322.04
+          "t": "2026-12-08T17:30:00.000Z",
+          "c": 322.51
         },
         {
-          "t": "2026-12-08T19:30:00.000Z",
-          "c": 322.7
+          "t": "2026-12-08T20:30:00.000Z",
+          "c": 321.67
         },
         {
-          "t": "2026-12-09T16:30:00.000Z",
-          "c": 322.61
+          "t": "2026-12-09T17:30:00.000Z",
+          "c": 321.85
         },
         {
-          "t": "2026-12-09T20:30:00.000Z",
-          "c": 321.87
+          "t": "2026-12-10T14:30:00.000Z",
+          "c": 316.43
         },
         {
-          "t": "2026-12-10T16:30:00.000Z",
-          "c": 316.77
+          "t": "2026-12-10T17:30:00.000Z",
+          "c": 316.42
         },
         {
           "t": "2026-12-10T21:00:00.000Z",
@@ -89262,7 +89262,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 41.4
+          "c": 41.36
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
@@ -107434,7 +107434,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 321.42
+          "c": 322.26
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
@@ -169092,7 +169092,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 149.43
+          "c": 148.29
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
@@ -188896,7 +188896,7 @@
         },
         {
           "t": "2026-12-07T05:00:00.000Z",
-          "c": 123.12
+          "c": 117.9
         },
         {
           "t": "2026-12-10T21:00:02.000Z",
@@ -227505,7 +227505,7 @@
         },
         {
           "t": "2026-12-07T05:00:00.000Z",
-          "c": 171.39
+          "c": 163.62
         },
         {
           "t": "2026-12-10T21:00:01.000Z",
@@ -381582,7 +381582,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 540.72
+          "c": 533.31
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
@@ -396528,7 +396528,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 160.47
+          "c": 158.35
         },
         {
           "t": "2026-12-10T17:30:00.000Z",
@@ -465969,7 +465969,7 @@
         },
         {
           "t": "2026-12-10T14:30:00.000Z",
-          "c": 80.75
+          "c": 80.82
         },
         {
           "t": "2026-12-10T17:30:00.000Z",

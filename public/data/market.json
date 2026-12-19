@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:18:58.976Z",
+  "updatedAt": "2026-12-19T19:29:08.214Z",
   "period": "3mo",
   "universeSize": 503,
   "source": {
@@ -8552,10 +8552,10 @@
   ],
   "news": [
     {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-18T22:13:40.000Z"
+      "publishedAt": "2026-12-18T21:26:06.000Z"
     },
     {
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
@@ -8576,10 +8576,10 @@
       "publishedAt": "2026-12-19T12:00:01.000Z"
     },
     {
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-19T06:00:01.000Z"
+      "publishedAt": "2026-12-18T21:39:48.000Z"
     },
     {
       "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
@@ -8588,10 +8588,16 @@
       "publishedAt": "2026-12-19T14:17:14.000Z"
     },
     {
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-19T14:59:19.000Z"
+      "publishedAt": "2026-12-18T22:13:40.000Z"
+    },
+    {
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T06:00:01.000Z"
     },
     {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -8600,22 +8606,16 @@
       "publishedAt": "2026-12-19T04:28:46.000Z"
     },
     {
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+      "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-18T15:15:23.000Z"
+      "publishedAt": "2026-12-19T00:10:18.000Z"
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
-      "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-18T23:42:32.000Z"
-    },
-    {
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T21:26:06.000Z"
+      "publishedAt": "2026-12-19T14:59:19.000Z"
     },
     {
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -8624,14 +8624,7 @@
       "publishedAt": "2026-12-18T15:21:21.000Z"
     }
   ],
-  "ipoNews": [
-    {
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T19:31:31.000Z"
-    }
-  ],
+  "ipoNews": [],
   "benchmark": {
     "symbol": "^GSPC",
     "name": "S&P 500",
@@ -185276,7 +185269,7 @@
           "c": 69.77
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 88.81
         }
       ],
@@ -185438,7 +185431,7 @@
           "c": 69.78
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 88.81
         }
       ]
@@ -402445,7 +402438,7 @@
           "c": 222.96
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 245.48
         }
       ],
@@ -413172,7 +413165,7 @@
           "c": 55.78
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 56.39
         }
       ],
@@ -435430,7 +435423,7 @@
           "c": 20.2
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 19.74
         }
       ],
@@ -435592,7 +435585,7 @@
           "c": 19.91
         },
         {
-          "t": "2026-12-18T21:00:00.000Z",
+          "t": "2026-12-18T21:00:01.000Z",
           "c": 19.74
         }
       ]

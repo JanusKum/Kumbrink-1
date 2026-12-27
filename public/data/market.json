@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:49:32.487Z",
+  "updatedAt": "2026-12-27T10:54:39.839Z",
   "period": "3mo",
   "universeSize": 503,
   "source": {
@@ -8552,16 +8552,40 @@
   ],
   "news": [
     {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T21:04:40.000Z"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T06:00:01.000Z"
+    },
+    {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "imageUrl": null,
       "publishedAt": "2026-12-26T06:00:01.000Z"
     },
     {
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+      "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-26T21:04:40.000Z"
+      "publishedAt": "2026-12-27T07:11:01.000Z"
+    },
+    {
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T07:53:10.000Z"
+    },
+    {
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T13:56:32.000Z"
     },
     {
       "title": "Buffett's children remain in control at Berkshire... for now",
@@ -8582,34 +8606,10 @@
       "publishedAt": "2026-12-26T20:05:20.000Z"
     },
     {
-      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-      "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T13:56:32.000Z"
-    },
-    {
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
       "imageUrl": null,
       "publishedAt": "2026-12-25T16:38:12.000Z"
-    },
-    {
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T14:18:35.000Z"
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T01:00:01.000Z"
-    },
-    {
-      "title": "Ecuador landslides triggered by heavy rains kill 17",
-      "url": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T06:19:49.000Z"
     },
     {
       "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
